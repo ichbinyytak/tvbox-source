@@ -32,7 +32,7 @@
     },
     {
       "key": "feifan",
-      "name": "🍀┃非凡┃资源 |5.9M|67ms",
+      "name": "🍀┃非凡┃资源 |5.8M|73ms",
       "type": 1,
       "api": "http://ffzy5.tv/api.php/provide/vod",
       "searchable": 1,
@@ -51,7 +51,7 @@
     },
     {
       "key": "AppRJ",
-      "name": "🍂┃热播┃高清 |2.2M|674ms",
+      "name": "🍂┃热播┃高清 |2.2M|1.0s",
       "type": 3,
       "api": "csp_AppRJ",
       "searchable": 1,
@@ -204,13 +204,23 @@
     },
     {
       "key": "Gz360",
-      "name": "🍂┃瓜子┃秒播 |0",
+      "name": "🍂┃瓜子┃秒播 |470K|1.2s",
       "type": 3,
       "api": "csp_Gz360",
       "searchable": 1,
       "filterable": 1,
       "quickSearch": 1,
       "changeable": 1
+    },
+    {
+      "key": "4kcz",
+      "name": "🍂┃厂长┃秒播 |死链",
+      "type": 3,
+      "api": "csp_Cz4k",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "https://www.4kcz.com,https://www.cz4k.com,https://www.czzy.site"
     },
     {
       "key": "Jianpian",
