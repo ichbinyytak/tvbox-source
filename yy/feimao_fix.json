@@ -1,5 +1,5 @@
 {
-  "spider": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d",
+  "spider": "http://w.junce.dpdns.org/261130.png;md5;72d90dcc1ffc92ede04b1d8801212b46",
   "wallpaper": "https://深色壁纸.xxooo.cf/",
   "logo": "http://w.junce.dpdns.org/fm.gif",
   "sites": [
@@ -24,16 +24,6 @@
       "indexs": 1,
       "changeable": 1,
       "quickSearch": 1
-    },
-    {
-      "key": "csp_Gz360",
-      "name": "🍉┃瓜子┃影视 |615K|941ms",
-      "type": 3,
-      "api": "csp_Gz360",
-      "playerType": 2,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
     },
     {
       "key": "干饭",
@@ -154,8 +144,18 @@
       "changeable": 1
     },
     {
+      "key": "csp_Gz360",
+      "name": "🍉┃瓜子┃影视 |224K|932ms",
+      "type": 3,
+      "api": "csp_Gz360",
+      "playerType": 2,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
       "key": "csp_Jpys",
-      "name": "🥇️┃金牌┃影视 |54K|1.9s",
+      "name": "🥇️┃金牌┃影视 |152K|4.6s",
       "type": 3,
       "api": "csp_Jpys",
       "ext": "https://y2s52n7.com",

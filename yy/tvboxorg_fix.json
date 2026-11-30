@@ -29,7 +29,7 @@
     },
     {
       "key": "tv_pref-007_csp_Auete",
-      "name": "🐼奥特·小盒子 |26.1M|70ms",
+      "name": "🐼奥特·小盒子 |26.1M|239ms",
       "type": 3,
       "api": "csp_Auete",
       "searchable": 1,
@@ -41,7 +41,7 @@
     },
     {
       "key": "tv_back-023_火狐",
-      "name": "🦊火狐采集·ok线路1 |6.6M|28ms",
+      "name": "🦊火狐采集·ok线路1 |6.9M|32ms",
       "type": 1,
       "api": "https://hhzyapi.com/api.php/provide/vod/",
       "searchable": 1,
@@ -76,7 +76,7 @@
     },
     {
       "key": "tv_back-023_csp_SNzy",
-      "name": "🐉┃索尼┃高清·ok线路1 |6.6M|40ms",
+      "name": "🐉┃索尼┃高清·ok线路1 |6.7M|86ms",
       "type": 1,
       "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
@@ -113,7 +113,7 @@
     },
     {
       "key": "tv_back-023_百度",
-      "name": "🎏百度┃采集·ok线路1 |6.0M|310ms",
+      "name": "🎏百度┃采集·ok线路1 |6.4M|160ms",
       "type": 1,
       "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
@@ -122,8 +122,27 @@
       "changeable": 1
     },
     {
+      "key": "tv_back-026_feifan",
+      "name": "🍀┃非凡┃资源·1号VIP源 |5.8M|607ms",
+      "type": 1,
+      "api": "http://ffzy5.tv/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "韩国剧",
+        "欧美剧",
+        "台湾剧",
+        "战争片",
+        "国产剧",
+        "大陆综艺"
+      ],
+      "hide": 1,
+      "changeable": 1
+    },
+    {
       "key": "tv_back-023_csp_非凡资源",
-      "name": "🥗┃非凡┃资源·ok线路1 |5.8M|271ms",
+      "name": "🥗┃非凡┃资源·ok线路1 |5.8M|745ms",
       "type": 1,
       "api": "http://ffzy1.tv/api.php/provide/vod/",
       "playurl": "json:http://jx.84jia.com/m3u8ts.php?url=",
@@ -160,27 +179,56 @@
       "changeable": 1
     },
     {
-      "key": "tv_back-026_feifan",
-      "name": "🍀┃非凡┃资源·1号VIP源 |5.8M|487ms",
+      "key": "tv_back-023_量子资源",
+      "name": "🥑┃量子┃资源·ok线路1 |3.6M|380ms",
       "type": 1,
-      "api": "http://ffzy5.tv/api.php/provide/vod",
+      "api": "https://lzizy1.com/api.php/provide/vod/",
+      "playurl": "json:http://jx.84jia.com/m3u8ts.php?url=",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
+      "filterable": 0,
       "categories": [
-        "韩国剧",
-        "欧美剧",
-        "台湾剧",
-        "战争片",
         "国产剧",
-        "大陆综艺"
+        "国产动漫",
+        "泰国剧",
+        "台湾剧",
+        "香港剧",
+        "欧美剧",
+        "韩国剧",
+        "日本剧",
+        "动漫",
+        "体育",
+        "剧情片",
+        "动作片",
+        "爱情片",
+        "喜剧片"
       ],
-      "hide": 1,
+      "changeable": 1
+    },
+    {
+      "key": "tv_pref-007_csp_Czsapp",
+      "name": "🏭厂长·小盒子 |2.2M|580ms",
+      "type": 3,
+      "api": "csp_Czsapp",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "https://www.czzy55.com/",
+      "jar": "http://xhztv.top/xhz/Yoursmile.jar",
+      "changeable": 1
+    },
+    {
+      "key": "WexAiReBo",
+      "name": "💥热播┃秒播💥 |2.2M|1.0s",
+      "type": 3,
+      "api": "csp_WexAiReBoGuard",
+      "searchable": 1,
+      "quickSearch": 1,
       "changeable": 1
     },
     {
       "key": "tv_back-023_taopian",
-      "name": "🕹️淘片┃采集·ok线路1 |4.8M|170ms",
+      "name": "🕹️淘片┃采集·ok线路1 |738K|475ms",
       "type": 1,
       "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
       "searchable": 1,
@@ -218,54 +266,6 @@
         "电影/纪录片"
       ],
       "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "tv_pref-007_csp_Czsapp",
-      "name": "🏭厂长·小盒子 |2.2M|380ms",
-      "type": 3,
-      "api": "csp_Czsapp",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "https://www.czzy55.com/",
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar",
-      "changeable": 1
-    },
-    {
-      "key": "WexAiReBo",
-      "name": "💥热播┃秒播💥 |2.2M|574ms",
-      "type": 3,
-      "api": "csp_WexAiReBoGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "tv_back-023_量子资源",
-      "name": "🥑┃量子┃资源·ok线路1 |2.1M|258ms",
-      "type": 1,
-      "api": "https://lzizy1.com/api.php/provide/vod/",
-      "playurl": "json:http://jx.84jia.com/m3u8ts.php?url=",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "categories": [
-        "国产剧",
-        "国产动漫",
-        "泰国剧",
-        "台湾剧",
-        "香港剧",
-        "欧美剧",
-        "韩国剧",
-        "日本剧",
-        "动漫",
-        "体育",
-        "剧情片",
-        "动作片",
-        "爱情片",
-        "喜剧片"
-      ],
       "changeable": 1
     },
     {
@@ -538,7 +538,7 @@
     },
     {
       "key": "WexAiGuaZi",
-      "name": "💥瓜子┃秒播💥 |464K|274ms",
+      "name": "💥瓜子┃秒播💥 |464K|180ms",
       "type": 3,
       "api": "csp_WexAiGuaZiGuard",
       "searchable": 1,
@@ -547,7 +547,7 @@
     },
     {
       "key": "tv_pref-007_csp_Bttwoo",
-      "name": "✌比特·小盒子 |457K|576ms",
+      "name": "✌比特·小盒子 |331K|774ms",
       "type": 3,
       "api": "csp_Bttwoo",
       "searchable": 1,
@@ -1773,7 +1773,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "ext": "{\"site\":\"https://www.hjzhencai.top,https://www.huanjuanwp.shop,https://www.aihuajuan.top\"}",
-      "jar": "http://118.89.172.248:8025/jar/tan.php"
+      "jar": "http://118.89.172.248:8025/jar/tan2.php"
     },
     {
       "key": "tv_back-017_玩偶",
@@ -1966,7 +1966,7 @@
         "type": 0,
         "name": " 简搜"
       },
-      "jar": "http://118.89.172.248:8025/jar/tan.php"
+      "jar": "http://118.89.172.248:8025/jar/tan2.php"
     },
     {
       "key": "tv_back-026_ZhiZhenPanCms",
@@ -1976,7 +1976,7 @@
       "searchable": 1,
       "filterable": 1,
       "ext": "{\"site\":[\"http://118.89.172.248:22776\"],\"name\":\"网盘CMS\"}",
-      "jar": "http://118.89.172.248:8025/jar/tan.php"
+      "jar": "http://118.89.172.248:8025/jar/tan2.php"
     },
     {
       "key": "tv_back-026_Star2",
@@ -1986,7 +1986,7 @@
       "searchable": 1,
       "filterable": 0,
       "ext": "{\"site\":[\"https://1.star2.cn\"],\"name\":\"剧透社\"}",
-      "jar": "http://118.89.172.248:8025/jar/tan.php"
+      "jar": "http://118.89.172.248:8025/jar/tan2.php"
     }
   ],
   "parses": [
