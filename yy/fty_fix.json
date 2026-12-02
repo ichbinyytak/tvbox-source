@@ -3,19 +3,8 @@
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "sites": [
     {
-      "key": "热播",
-      "name": "📺热播┃多线 |2.2M|791ms",
-      "type": 3,
-      "api": "csp_AppTTGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "uqGL1bNENExT7/hGxpSE5qU="
-    },
-    {
       "key": "厂长",
-      "name": "📔厂长┃不卡 |2.2M|885ms",
+      "name": "📔厂长┃不卡 |2.2M|933ms",
       "type": 3,
       "api": "csp_NewCzGuard",
       "timeout": 10,
@@ -25,8 +14,19 @@
       "changeable": 1
     },
     {
+      "key": "热播",
+      "name": "📺热播┃多线 |2.2M|1.3s",
+      "type": 3,
+      "api": "csp_AppTTGuard",
+      "timeout": 10,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "uqGL1bNENExT7/hGxpSE5qU="
+    },
+    {
       "key": "奥特",
-      "name": "🏝奥特┃多线 |759K|752ms",
+      "name": "🏝奥特┃多线 |668K|770ms",
       "type": 3,
       "api": "csp_AueteGuard",
       "timeout": 10,
@@ -133,7 +133,7 @@
     },
     {
       "key": "瓜子",
-      "name": "👀瓜子┃不卡 |464K|280ms",
+      "name": "👀瓜子┃不卡 |464K|469ms",
       "type": 3,
       "api": "csp_AppgzGuard",
       "timeout": 15,
@@ -143,7 +143,7 @@
     },
     {
       "key": "比特",
-      "name": "🍄比特┃不卡 |337K|763ms",
+      "name": "🍄比特┃不卡 |346K|765ms",
       "type": 3,
       "api": "csp_BttwooGuard",
       "timeout": 10,
