@@ -29,7 +29,7 @@
     },
     {
       "key": "tv_pref-007_csp_Auete",
-      "name": "🐼奥特·小盒子 |32.5M|216ms",
+      "name": "🐼奥特·小盒子 |32.5M|257ms",
       "type": 3,
       "api": "csp_Auete",
       "searchable": 1,
@@ -41,7 +41,7 @@
     },
     {
       "key": "tv_back-023_量子资源",
-      "name": "🥑┃量子┃资源·ok线路1 |14.1M|557ms",
+      "name": "🥑┃量子┃资源·ok线路1 |11.8M|571ms",
       "type": 1,
       "api": "https://lzizy1.com/api.php/provide/vod/",
       "playurl": "json:http://jx.84jia.com/m3u8ts.php?url=",
@@ -67,43 +67,8 @@
       "changeable": 1
     },
     {
-      "key": "tv_back-023_火狐",
-      "name": "🦊火狐采集·ok线路1 |6.7M|54ms",
-      "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "categories": [
-        "内地剧",
-        "动作片",
-        "科幻片",
-        "战争片",
-        "喜剧片",
-        "爱情片",
-        "恐怖片",
-        "犯罪片",
-        "剧情片",
-        "冒险片",
-        "记录片",
-        "韩剧",
-        "香港剧",
-        "台湾剧",
-        "欧美剧",
-        "日剧",
-        "马泰剧",
-        "体育赛事",
-        "综艺",
-        "动画片",
-        "中国动漫",
-        "日本动漫",
-        "欧美动漫"
-      ],
-      "changeable": 1
-    },
-    {
       "key": "tv_back-023_feisu",
-      "name": "🛰️飞速┃采集·ok线路1 |6.7M|514ms",
+      "name": "🛰️飞速┃采集·ok线路1 |6.7M|521ms",
       "type": 1,
       "api": "https://www.feisuzyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
@@ -144,7 +109,7 @@
     },
     {
       "key": "tv_back-023_csp_SNzy",
-      "name": "🐉┃索尼┃高清·ok线路1 |6.4M|66ms",
+      "name": "🐉┃索尼┃高清·ok线路1 |6.6M|57ms",
       "type": 1,
       "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
@@ -180,8 +145,53 @@
       "changeable": 1
     },
     {
+      "key": "tv_back-023_火狐",
+      "name": "🦊火狐采集·ok线路1 |6.6M|34ms",
+      "type": 1,
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "内地剧",
+        "动作片",
+        "科幻片",
+        "战争片",
+        "喜剧片",
+        "爱情片",
+        "恐怖片",
+        "犯罪片",
+        "剧情片",
+        "冒险片",
+        "记录片",
+        "韩剧",
+        "香港剧",
+        "台湾剧",
+        "欧美剧",
+        "日剧",
+        "马泰剧",
+        "体育赛事",
+        "综艺",
+        "动画片",
+        "中国动漫",
+        "日本动漫",
+        "欧美动漫"
+      ],
+      "changeable": 1
+    },
+    {
+      "key": "tv_back-023_百度",
+      "name": "🎏百度┃采集·ok线路1 |6.0M|242ms",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "filterable": 0,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
       "key": "tv_back-026_tiantang",
-      "name": "🍀┃天堂┃资源·1号VIP源 |5.7M|367ms",
+      "name": "🍀┃天堂┃资源·1号VIP源 |5.9M|294ms",
       "type": 1,
       "api": "https://api.dyttcj.com/api.php/provide/vod",
       "searchable": 1,
@@ -200,7 +210,7 @@
     },
     {
       "key": "tv_back-026_feifan",
-      "name": "🍀┃非凡┃资源·1号VIP源 |5.7M|172ms",
+      "name": "🍀┃非凡┃资源·1号VIP源 |5.8M|178ms",
       "type": 1,
       "api": "http://ffzy5.tv/api.php/provide/vod",
       "searchable": 1,
@@ -219,7 +229,7 @@
     },
     {
       "key": "tv_back-023_csp_非凡资源",
-      "name": "🥗┃非凡┃资源·ok线路1 |5.7M|621ms",
+      "name": "🥗┃非凡┃资源·ok线路1 |5.8M|181ms",
       "type": 1,
       "api": "http://ffzy1.tv/api.php/provide/vod/",
       "playurl": "json:http://jx.84jia.com/m3u8ts.php?url=",
@@ -256,17 +266,8 @@
       "changeable": 1
     },
     {
-      "key": "WexAiReBo",
-      "name": "💥热播┃秒播💥 |2.2M|766ms",
-      "type": 3,
-      "api": "csp_WexAiReBoGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
       "key": "tv_pref-007_csp_Czsapp",
-      "name": "🏭厂长·小盒子 |2.2M|1.0s",
+      "name": "🏭厂长·小盒子 |2.2M|604ms",
       "type": 3,
       "api": "csp_Czsapp",
       "searchable": 1,
@@ -277,8 +278,17 @@
       "changeable": 1
     },
     {
+      "key": "WexAiReBo",
+      "name": "💥热播┃秒播💥 |2.2M|1.4s",
+      "type": 3,
+      "api": "csp_WexAiReBoGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
       "key": "tv_back-023_taopian",
-      "name": "🕹️淘片┃采集·ok线路1 |743K|461ms",
+      "name": "🕹️淘片┃采集·ok线路1 |741K|441ms",
       "type": 1,
       "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
       "searchable": 1,
@@ -615,7 +625,7 @@
     },
     {
       "key": "WexAiGuaZi",
-      "name": "💥瓜子┃秒播💥 |464K|286ms",
+      "name": "💥瓜子┃秒播💥 |464K|353ms",
       "type": 3,
       "api": "csp_WexAiGuaZiGuard",
       "searchable": 1,
@@ -624,7 +634,7 @@
     },
     {
       "key": "tv_pref-007_csp_Bttwoo",
-      "name": "✌比特·小盒子 |325K|728ms",
+      "name": "✌比特·小盒子 |346K|718ms",
       "type": 3,
       "api": "csp_Bttwoo",
       "searchable": 1,
@@ -635,7 +645,7 @@
     },
     {
       "key": "tv_back-026_JuLiang",
-      "name": "🍀┃巨量┃资源·1号VIP源 |95K|1.2s",
+      "name": "🍀┃巨量┃资源·1号VIP源 |126K|1.5s",
       "type": 1,
       "api": "https://api.juliang.live/api/provide/vod",
       "searchable": 1,
@@ -845,16 +855,6 @@
         "港台综艺",
         "日韩综艺"
       ]
-    },
-    {
-      "key": "tv_back-023_百度",
-      "name": "🎏百度┃采集·ok线路1 |0",
-      "type": 1,
-      "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "filterable": 0,
-      "quickSearch": 1,
-      "changeable": 1
     },
     {
       "key": "賤賤",
@@ -1956,7 +1956,7 @@
       "timeout": 30,
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 1,
+      "changeable": 0,
       "ext": {
         "Cloud-drive": "tvfan/Cloud-drive.txt"
       },
