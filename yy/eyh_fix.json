@@ -32,7 +32,7 @@
     },
     {
       "key": "feifan",
-      "name": "🍀┃非凡┃资源 |5.7M|521ms",
+      "name": "🍀┃非凡┃资源 |5.9M|741ms",
       "type": 1,
       "api": "http://ffzy5.tv/api.php/provide/vod",
       "searchable": 1,
@@ -51,7 +51,7 @@
     },
     {
       "key": "AppRJ",
-      "name": "🍂┃热播┃高清 |2.2M|540ms",
+      "name": "🍂┃热播┃高清 |2.2M|899ms",
       "type": 3,
       "api": "csp_AppRJ",
       "searchable": 1,
@@ -68,7 +68,7 @@
     },
     {
       "key": "Gz360",
-      "name": "🍂┃瓜子┃秒播 |509K|1.7s",
+      "name": "🍂┃瓜子┃秒播 |836K|951ms",
       "type": 3,
       "api": "csp_Gz360",
       "searchable": 1,
