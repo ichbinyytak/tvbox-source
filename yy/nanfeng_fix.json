@@ -21,7 +21,7 @@
       "quickSearch": 1
     },
     {
-      "name": "🏭厂长 |2.2M|627ms",
+      "name": "🏭厂长 |2.2M|896ms",
       "key": "Czzy",
       "type": 3,
       "api": "csp_CzzyAmns",
@@ -422,7 +422,7 @@
       "changeable": 1
     },
     {
-      "name": "🍉瓜子 |464K|188ms",
+      "name": "🍉瓜子 |464K|333ms",
       "key": "csp_Guazi",
       "type": 3,
       "api": "csp_GuaziAmns",
