@@ -1,5 +1,5 @@
 {
-  "spider": "http://w.junce.dpdns.org/pandaQ261207.png;md5;c8e0b4be67f595dd956d71d686576a3a",
+  "spider": "http://w.junce.dpdns.org/pandaQ261201.png;md5;5c98ab9adb1c5ae8aecc03749fc007fb",
   "wallpaper": "https://深色壁纸.xxooo.cf/",
   "logo": "http://w.junce.dpdns.org/fm.gif",
   "sites": [
@@ -20,7 +20,7 @@
       "api": "csp_Push",
       "playerType": "1",
       "searchable": 0,
-      "ext": "http://.json/txt/ken.txt",
+      "ext": "https://www.iyouhun.com/tv/.json/txt/ken.txt",
       "indexs": 1,
       "changeable": 1,
       "quickSearch": 1
@@ -145,7 +145,7 @@
     },
     {
       "key": "csp_Gz360",
-      "name": "🍉┃瓜子┃影视 |464K|301ms",
+      "name": "🍉┃瓜子┃影视 |464K|302ms",
       "type": 3,
       "api": "csp_Gz360",
       "playerType": 2,
@@ -155,7 +155,7 @@
     },
     {
       "key": "csp_Jpys",
-      "name": "🥇️┃金牌┃影视 |77K|2.5s",
+      "name": "🥇️┃金牌┃影视 |98K|2.4s",
       "type": 3,
       "api": "csp_Jpys",
       "ext": "https://y2s52n7.com",
@@ -351,7 +351,7 @@
       "key": "儿童",
       "name": "📚┃儿童┃启蒙 |非影",
       "type": 3,
-      "api": "http://api/drpy2.min.js",
+      "api": "http://%E8%82%A5%E7%8C%AB.net/api/drpy2.min.js",
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
@@ -359,7 +359,7 @@
         "type": "rect",
         "ratio": 1.597
       },
-      "ext": "http://js/兔小贝.js"
+      "ext": "http://%E8%82%A5%E7%8C%AB.net/js/兔小贝.js"
     },
     {
       "key": "csp_少儿",
