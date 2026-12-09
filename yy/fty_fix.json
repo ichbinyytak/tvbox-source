@@ -1,25 +1,14 @@
 {
-  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/59a04682429de6802fdea4cebf0d0e76.jpg;md5;95f26899d1e3329c032aff66d595eed2",
+  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/17d9edc960abb9846381a33009c8b0e7.jpg;md5;847e8bd93214a132475af1099e4cac05",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "sites": [
     {
       "key": "点我切源",
-      "name": "片单┃ <修复嘟嘟>",
+      "name": "片单┃ <二修嘟嘟>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
       "searchable": 0,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "厂长",
-      "name": "📔厂长┃不卡 |2.2M|1.0s",
-      "type": 3,
-      "api": "csp_NewCzGuard",
-      "timeout": 10,
-      "playerType": 1,
-      "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
     },
@@ -33,6 +22,17 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "uqGL1bNENExT7/hGxpSE5qU="
+    },
+    {
+      "key": "厂长",
+      "name": "📔厂长┃不卡 |2.2M|1.3s",
+      "type": 3,
+      "api": "csp_NewCzGuard",
+      "timeout": 10,
+      "playerType": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
     },
     {
       "key": "爱刷",
@@ -143,7 +143,7 @@
     },
     {
       "key": "瓜子",
-      "name": "👀瓜子┃不卡 |464K|350ms",
+      "name": "👀瓜子┃不卡 |464K|299ms",
       "type": 3,
       "api": "csp_AppgzGuard",
       "timeout": 15,
@@ -153,7 +153,7 @@
     },
     {
       "key": "比特",
-      "name": "🍄比特┃不卡 |329K|786ms",
+      "name": "🍄比特┃不卡 |360K|731ms",
       "type": 3,
       "api": "csp_BttwooGuard",
       "timeout": 10,
