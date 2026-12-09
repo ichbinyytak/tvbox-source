@@ -1,5 +1,5 @@
 {
-  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/spider.jar;md5;eed94600331e52c853b7d62f621967c8",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/spider.jar;md5;32b8a984bb4b303504fcf552c76fbbfc",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "logo": "https://pic7.fukit.cn/autoupload/gE6Y0Af2tjXBCNig6CtNDI12_FRYNb81z6UPhMWD8iI/20251224/dJkT/1080X1080/logo.jpg/webp",
   "sites": [
@@ -15,7 +15,7 @@
     },
     {
       "key": "热播影视",
-      "name": "热播 • APP |2.2M|1.1s",
+      "name": "热播 • APP |2.2M|1.2s",
       "type": 3,
       "api": "csp_AppRJ",
       "searchable": 1,
@@ -309,19 +309,6 @@
       }
     },
     {
-      "key": "童趣",
-      "name": "童趣 • 儿童",
-      "type": 3,
-      "api": "csp_TongQu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
-      }
-    },
-    {
       "key": "兔小贝",
       "name": "兔小贝 • 儿童",
       "type": 3,
@@ -349,7 +336,7 @@
     },
     {
       "key": "瓜子影视",
-      "name": "瓜子 • 影视 |464K|194ms",
+      "name": "瓜子 • 影视 |464K|584ms",
       "type": 3,
       "api": "csp_Gz360",
       "searchable": 1,
@@ -358,7 +345,7 @@
     },
     {
       "key": "旺旺影视",
-      "name": "旺旺 • 影视 |215K|1.4s",
+      "name": "旺旺 • 影视 |88K|4.2s",
       "type": 3,
       "api": "csp_Wwys",
       "ext": "https://vip.wwgz.cn:5200",
@@ -418,7 +405,6 @@
       "type": 3,
       "ext": {
         "site": [
-          "https://www.whhyn.com",
           "https://www.zxfmj.com"
         ]
       }
