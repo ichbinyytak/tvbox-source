@@ -45,12 +45,13 @@
     {
       "key": "pg",
       "name": "玩偶影视",
-      "enabled": true,
+      "enabled": false,
       "role": "main",
       "urls": [
         "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/fun.json",
         "https://raw.githubusercontent.com/cluntop/tvbox/main/fun.json"
-      ]
+      ],
+      "reason": "已停更超过一个月 (已断更 31 天)"
     },
     {
       "key": "ok",
