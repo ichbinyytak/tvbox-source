@@ -145,7 +145,7 @@
     },
     {
       "key": "csp_Gz360",
-      "name": "🍉┃瓜子┃影视 |270K|1.3s",
+      "name": "🍉┃瓜子┃影视 |252K|976ms",
       "type": 3,
       "api": "csp_Gz360",
       "playerType": 2,
@@ -155,7 +155,7 @@
     },
     {
       "key": "csp_Jpys",
-      "name": "🥇️┃金牌┃影视 |134K|2.5s",
+      "name": "🥇️┃金牌┃影视 |50K|3.5s",
       "type": 3,
       "api": "csp_Jpys",
       "ext": "https://y2s52n7.com",
@@ -471,8 +471,8 @@
       "timeout": 30,
       "ext": {
         "site_urls": [
-          "http://sd.sduc.site/",
-          "http://sd.sduc.site/"
+          "http://sd.sduc.live/",
+          "http://go.sduc.live/"
         ],
         "threadinfo": {
           "chunksize": 512,
