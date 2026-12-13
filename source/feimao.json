@@ -85,8 +85,8 @@
       "timeout": 30,
       "ext": {
         "site_urls": [
-          "http://sd.sduc.live/",
-          "http://go.sduc.live/"
+          "http://sd.sduc.site/",
+          "http://sd.sduc.site/"
         ],
         "threadinfo": {
           "chunksize": 512,
@@ -412,7 +412,7 @@
       "key": "儿童",
       "name": "📚┃儿童┃启蒙",
       "type": 3,
-      "api": "http://api/drpy2.min.js",
+      "api": "http://%E8%82%A5%E7%8C%AB.net/api/drpy2.min.js",
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
@@ -420,7 +420,7 @@
         "type": "rect",
         "ratio": 1.597
       },
-      "ext": "http://js/兔小贝.js"
+      "ext": "http://%E8%82%A5%E7%8C%AB.net/js/兔小贝.js"
     },
     {
       "key": "csp_少儿",
@@ -489,7 +489,7 @@
       "api": "csp_Push",
       "playerType": "1",
       "searchable": 0,
-      "ext": "http://.json/txt/ken.txt"
+      "ext": "https://www.iyouhun.com/tv/.json/txt/ken.txt"
     }
   ],
   "parses": [

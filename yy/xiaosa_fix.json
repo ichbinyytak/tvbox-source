@@ -1,5 +1,5 @@
 {
-  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/spider.jar;md5;2656d2c42dbc2c3a6e0fa432b688375c",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "logo": "https://pic7.fukit.cn/autoupload/gE6Y0Af2tjXBCNig6CtNDI12_FRYNb81z6UPhMWD8iI/20251224/dJkT/1080X1080/logo.jpg/webp",
   "sites": [
@@ -15,7 +15,7 @@
     },
     {
       "key": "热播影视",
-      "name": "热播 • APP |2.2M|374ms",
+      "name": "热播 • APP |2.2M|351ms",
       "type": 3,
       "api": "csp_AppRJ",
       "searchable": 1,
@@ -99,7 +99,7 @@
       "type": 3,
       "api": "csp_AppV7",
       "ext": {
-        "host": "http://app2.dsx.ac/ndsx.php",
+        "host": "http://appp.dsx.ac/ndsx.php",
         "version": "4.0.6",
         "version_number": "4006",
         "pk_id": "com.qdsj.zxt.hzjc",
@@ -355,7 +355,7 @@
     },
     {
       "key": "瓜子影视",
-      "name": "瓜子 • 影视 |464K|519ms",
+      "name": "瓜子 • 影视 |464K|605ms",
       "type": 3,
       "api": "csp_Gz360",
       "ext": {
@@ -377,7 +377,7 @@
     },
     {
       "key": "旺旺影视",
-      "name": "旺旺 • 影视 |162K|3.3s",
+      "name": "旺旺 • 影视 |218K|2.9s",
       "type": 3,
       "api": "csp_Wwys",
       "ext": "https://vip.wwgz.cn:5200",
