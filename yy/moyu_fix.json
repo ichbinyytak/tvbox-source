@@ -21,21 +21,8 @@
       "changeable": 1
     },
     {
-      "key": "Rebo",
-      "name": "🍓┆热播┆APP |2.2M|1.1s",
-      "type": 3,
-      "api": "csp_AppRJ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": {
-        "url": "http://v.rbotv.cn"
-      },
-      "changeable": 1
-    },
-    {
       "key": "CZ",
-      "name": "🏭┆厂长┆影视 |2.2M|1.2s",
+      "name": "🏭┆厂长┆影视 |2.2M|222ms",
       "type": 3,
       "api": "csp_CZ",
       "searchable": 1,
@@ -50,6 +37,19 @@
           "https://czzy.top",
           "https://www.4kcz.com"
         ]
+      },
+      "changeable": 1
+    },
+    {
+      "key": "Rebo",
+      "name": "🍓┆热播┆APP |2.2M|644ms",
+      "type": 3,
+      "api": "csp_AppRJ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {
+        "url": "http://v.rbotv.cn"
       },
       "changeable": 1
     },
@@ -247,7 +247,7 @@
     },
     {
       "key": "Guazi",
-      "name": "🍉┆瓜子┆影视 |464K|514ms",
+      "name": "🍉┆瓜子┆影视 |464K|188ms",
       "type": 3,
       "api": "csp_Guazi",
       "searchable": 1,
@@ -264,7 +264,7 @@
     },
     {
       "key": "Wwys",
-      "name": "🍙┆糯米┆影视 |174K|3.8s",
+      "name": "🍙┆糯米┆影视 |224K|3.5s",
       "type": 3,
       "api": "csp_Wwys",
       "searchable": 1,
@@ -331,17 +331,6 @@
       "ext": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/VbeD/share.json"
     },
     {
-      "key": "bili",
-      "name": "🎨┆笔触┆琉璃 |非影",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": {
-        "cookie": ""
-      }
-    },
-    {
       "key": "HonHon",
       "name": "🍅┆红红┆短剧 |非影",
       "type": 3,
@@ -354,6 +343,17 @@
       "ext": {
         "host": "https://honhon.wya6.com",
         "quality": "1080p"
+      }
+    },
+    {
+      "key": "bili",
+      "name": "🎨┆笔触┆琉璃 |非影",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": {
+        "cookie": ""
       }
     },
     {
