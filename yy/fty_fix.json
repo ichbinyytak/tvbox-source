@@ -14,7 +14,7 @@
     },
     {
       "key": "热播",
-      "name": "📺热播┃多线 |2.2M|832ms",
+      "name": "📺热播┃多线 |2.2M|1.2s",
       "type": 3,
       "api": "csp_AppTTGuard",
       "timeout": 10,
@@ -25,7 +25,7 @@
     },
     {
       "key": "厂长",
-      "name": "📔厂长┃不卡 |2.2M|1.5s",
+      "name": "📔厂长┃不卡 |2.2M|1.2s",
       "type": 3,
       "api": "csp_NewCzGuard",
       "timeout": 10,
@@ -143,7 +143,7 @@
     },
     {
       "key": "瓜子",
-      "name": "👀瓜子┃不卡 |464K|262ms",
+      "name": "👀瓜子┃不卡 |464K|238ms",
       "type": 3,
       "api": "csp_AppgzGuard",
       "timeout": 15,
@@ -153,7 +153,7 @@
     },
     {
       "key": "比特",
-      "name": "🍄比特┃不卡 |328K|768ms",
+      "name": "🍄比特┃不卡 |189K|744ms",
       "type": 3,
       "api": "csp_BttwooGuard",
       "timeout": 10,
