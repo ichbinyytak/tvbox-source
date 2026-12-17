@@ -2,7 +2,7 @@
   "sites": [
     {
       "key": "py_hongguo",
-      "name": "红果[py] |57.0M|56ms",
+      "name": "红果[py] |42.5M|135ms",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/hongguo.py",
       "ext": {},
@@ -11,38 +11,17 @@
       "changeable": 1
     },
     {
-      "key": "py_Asyouwish",
-      "name": "如意[py] |34.3M|52ms",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/ruyishipin.py",
-      "ext": {},
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "py_wbbb",
-      "name": "歪比巴卜[py] |33.3M|88ms",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/wbbb.py",
-      "ext": {},
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "py_qiyoudy",
-      "name": "奇优影视[py] |27.3M|59ms",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/qiyoudy.py",
-      "ext": {},
+      "key": "旺旺",
+      "name": "旺旺 | 采集 |26.8M|562ms",
+      "type": 1,
+      "api": "https://api.wwzy.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
     },
     {
       "key": "py_8kvod",
-      "name": "酷客[py] |27.3M|56ms",
+      "name": "酷客[py] |21.6M|119ms",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/8kvod.py",
       "ext": {},
@@ -51,69 +30,20 @@
       "changeable": 1
     },
     {
-      "key": "旺旺",
-      "name": "旺旺 | 采集 |26.7M|514ms",
-      "type": 1,
-      "api": "https://api.wwzy.tv/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "py_oule",
-      "name": "欧乐影院[py] |25.5M|84ms",
+      "key": "py_qiyoudy",
+      "name": "奇优影视[py] |19.5M|147ms",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/oule.py",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/qiyoudy.py",
       "ext": {},
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
     },
     {
-      "key": "py_aigua",
-      "name": "爱瓜TV[py] |24.3M|82ms",
+      "key": "py_yangguang",
+      "name": "阳光影视[py] |19.1M|157ms",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/aigua.py",
-      "ext": {},
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "py_pufferfish",
-      "name": "河豚[py] |24.2M|43ms",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/pufferfish.py",
-      "ext": {},
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "py_juok3",
-      "name": "剧OK[py] |23.3M|82ms",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/juok3.py",
-      "ext": {},
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "py_guazi",
-      "name": "瓜子[py] |22.1M|51ms",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/guazi.py",
-      "ext": {},
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "py_huavod",
-      "name": "华视[py] |21.3M|53ms",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/huavod.py",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/yangguang.py",
       "ext": {},
       "searchable": 1,
       "quickSearch": 1,
@@ -121,7 +51,7 @@
     },
     {
       "key": "py_duoduo",
-      "name": "多多影视[py] |19.0M|49ms",
+      "name": "多多影视[py] |19.0M|129ms",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/duoduo.py",
       "ext": {},
@@ -130,20 +60,10 @@
       "changeable": 1
     },
     {
-      "key": "py_金牌影院",
-      "name": "金牌影院[py] |17.9M|60ms",
+      "key": "py_juok3",
+      "name": "剧OK[py] |18.5M|147ms",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/goldmedal.py",
-      "ext": {},
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "py_maple",
-      "name": "枫叶[py] |17.8M|49ms",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/maple.py",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/juok3.py",
       "ext": {},
       "searchable": 1,
       "quickSearch": 1,
@@ -151,7 +71,7 @@
     },
     {
       "key": "py_douban",
-      "name": "豆瓣[py] |17.2M|68ms",
+      "name": "豆瓣[py] |17.2M|113ms",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/douban.py",
       "changeable": 1,
@@ -160,8 +80,18 @@
       "quickSearch": 1
     },
     {
+      "key": "py_金牌影院",
+      "name": "金牌影院[py] |16.9M|104ms",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/goldmedal.py",
+      "ext": {},
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
       "key": "py_bubuzhuiju",
-      "name": "布布追剧[py] |16.3M|176ms",
+      "name": "布布追剧[py] |16.3M|131ms",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/bubuzhuiju.py",
       "ext": {},
@@ -170,18 +100,8 @@
       "changeable": 1
     },
     {
-      "key": "py_kkys",
-      "name": "可可追剧[py] |15.4M|75ms",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/kkys.py",
-      "ext": {},
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
       "key": "py_shanzha",
-      "name": "山楂影视[py] |14.9M|95ms",
+      "name": "山楂影视[py] |14.9M|180ms",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/shanzha.py",
       "ext": {},
@@ -191,7 +111,7 @@
     },
     {
       "key": "py_ppnix",
-      "name": "PPnix[py] |14.8M|71ms",
+      "name": "PPnix[py] |14.8M|89ms",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/ppnix.py",
       "ext": {},
@@ -200,17 +120,8 @@
       "changeable": 1
     },
     {
-      "key": "暴风",
-      "name": "暴风 | 采集 |14.4M|243ms",
-      "type": 1,
-      "api": "https://apibfzy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
       "key": "py_Egg",
-      "name": "蛋蛋[py] |14.3M|61ms",
+      "name": "蛋蛋[py] |14.3M|137ms",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/ddmf.py",
       "ext": {},
@@ -219,27 +130,37 @@
       "changeable": 1
     },
     {
-      "key": "量子",
-      "name": "量子 | 采集 |13.5M|243ms",
-      "type": 1,
-      "api": "https://lzzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "py_yangguang",
-      "name": "阳光影视[py] |13.5M|48ms",
+      "key": "py_aigua",
+      "name": "爱瓜TV[py] |14.3M|129ms",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/yangguang.py",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/aigua.py",
       "ext": {},
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
     },
     {
+      "key": "py_wbbb",
+      "name": "歪比巴卜[py] |14.2M|183ms",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/wbbb.py",
+      "ext": {},
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "暴风",
+      "name": "暴风 | 采集 |13.6M|859ms",
+      "type": 1,
+      "api": "https://apibfzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
       "key": "py_juzong",
-      "name": "剧踪[py] |13.0M|84ms",
+      "name": "剧踪[py] |13.0M|110ms",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/juzong.py",
       "ext": {},
@@ -248,8 +169,18 @@
       "changeable": 1
     },
     {
+      "key": "py_maple",
+      "name": "枫叶[py] |12.9M|129ms",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/maple.py",
+      "ext": {},
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
       "key": "py_dsystv",
-      "name": "袋鼠影视[py] |12.5M|68ms",
+      "name": "袋鼠影视[py] |12.5M|150ms",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/dsystv.py",
       "ext": {
@@ -260,8 +191,17 @@
       "changeable": 1
     },
     {
+      "key": "量子",
+      "name": "量子 | 采集 |12.0M|758ms",
+      "type": 1,
+      "api": "https://lzzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
       "key": "py_YYMP3",
-      "name": "YYMP3[py] |11.4M|45ms",
+      "name": "YYMP3[py] |11.4M|89ms",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/yymp3.py",
       "ext": {},
@@ -271,7 +211,7 @@
     },
     {
       "key": "py_saohuo",
-      "name": "骚火影视[py] |9.8M|65ms",
+      "name": "骚火影视[py] |9.8M|142ms",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/saohuo.py",
       "ext": {},
@@ -280,8 +220,28 @@
       "changeable": 1
     },
     {
+      "key": "py_Asyouwish",
+      "name": "如意[py] |8.4M|96ms",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/ruyishipin.py",
+      "ext": {},
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "py_huavod",
+      "name": "华视[py] |7.8M|123ms",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/huavod.py",
+      "ext": {},
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
       "key": "py_guowaiju",
-      "name": "国外剧情[py] |7.8M|42ms",
+      "name": "国外剧情[py] |7.8M|100ms",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/guowaiju.py",
       "ext": {},
@@ -290,17 +250,18 @@
       "changeable": 1
     },
     {
-      "key": "360",
-      "name": "360 | 采集 |7.4M|461ms",
-      "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod/",
+      "key": "py_guazi",
+      "name": "瓜子[py] |7.6M|117ms",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/guazi.py",
+      "ext": {},
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
     },
     {
       "key": "艾旦",
-      "name": "艾旦 | 采集 |7.4M|353ms",
+      "name": "艾旦 | 采集 |7.4M|1.2s",
       "type": 1,
       "api": "https://www.lovedan.net/api.php/provide/vod/",
       "searchable": 1,
@@ -309,7 +270,7 @@
     },
     {
       "key": "金鹰",
-      "name": "金鹰 | 采集 |7.1M|35ms",
+      "name": "金鹰 | 采集 |6.8M|81ms",
       "type": 1,
       "api": "https://jyzyapi.com/api.php/provide/vod/",
       "searchable": 1,
@@ -318,7 +279,7 @@
     },
     {
       "key": "新浪",
-      "name": "新浪 | 采集 |7.1M|241ms",
+      "name": "新浪 | 采集 |6.8M|210ms",
       "type": 1,
       "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
       "searchable": 1,
@@ -326,8 +287,17 @@
       "changeable": 1
     },
     {
+      "key": "无尽",
+      "name": "无尽 | 采集 |6.7M|158ms",
+      "type": 1,
+      "api": "https://api.wujinapi.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
       "key": "光速",
-      "name": "光速 | 采集 |6.9M|28ms",
+      "name": "光速 | 采集 |6.6M|72ms",
       "type": 1,
       "api": "https://api.guangsuapi.com/api.php/provide/vod/",
       "searchable": 1,
@@ -335,26 +305,17 @@
       "changeable": 1
     },
     {
-      "key": "豪华",
-      "name": "豪华 | 采集 |6.8M|30ms",
+      "key": "索尼",
+      "name": "索尼 | 采集  |6.6M|124ms",
       "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "豪华",
-      "name": "豪华 | 采集 |6.8M|44ms",
-      "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "api": "https://suoniapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
     },
     {
       "key": "极速",
-      "name": "极速 | 采集 |6.8M|215ms",
+      "name": "极速 | 采集 |6.5M|145ms",
       "type": 1,
       "api": "https://jszyapicj.com/api.php/provide/vod/",
       "searchable": 1,
@@ -363,7 +324,7 @@
     },
     {
       "key": "ikun",
-      "name": "ikun | 采集 |6.7M|103ms",
+      "name": "ikun | 采集 |6.5M|171ms",
       "type": 1,
       "api": "https://ikunzyapi.com/api.php/provide/vod/",
       "searchable": 1,
@@ -371,44 +332,35 @@
       "changeable": 1
     },
     {
-      "key": "速播",
-      "name": "速播 | 采集 |6.6M|39ms",
+      "key": "360",
+      "name": "360 | 采集 |6.5M|366ms",
       "type": 1,
-      "api": "https://subocj.com/api.php/provide/vod/",
+      "api": "https://360zy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
     },
     {
-      "key": "无尽",
-      "name": "无尽 | 采集 |6.6M|65ms",
+      "key": "豪华",
+      "name": "豪华 | 采集 |6.5M|74ms",
       "type": 1,
-      "api": "https://api.wujinapi.me/api.php/provide/vod/",
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
     },
     {
-      "key": "最大",
-      "name": "最大 | 采集 |6.5M|37ms",
+      "key": "豪华",
+      "name": "豪华 | 采集 |6.5M|84ms",
       "type": 1,
-      "api": "https://api.zuidapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "索尼",
-      "name": "索尼 | 采集  |6.5M|91ms",
-      "type": 1,
-      "api": "https://suoniapi.com/api.php/provide/vod/",
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
     },
     {
       "key": "py_jieyingshi",
-      "name": "界影视[py] |6.4M|47ms",
+      "name": "界影视[py] |6.4M|125ms",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/jieyingshi.py",
       "ext": {},
@@ -417,8 +369,36 @@
       "changeable": 1
     },
     {
+      "key": "速播",
+      "name": "速播 | 采集 |6.3M|74ms",
+      "type": 1,
+      "api": "https://subocj.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "最大",
+      "name": "最大 | 采集 |6.3M|88ms",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "py_oule",
+      "name": "欧乐影院[py] |6.3M|181ms",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/oule.py",
+      "ext": {},
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
       "key": "牛牛",
-      "name": "牛牛 | 采集 |6.4M|143ms",
+      "name": "牛牛 | 采集 |6.2M|209ms",
       "type": 1,
       "api": "https://api.niuniuzy.me/api.php/provide/vod/",
       "searchable": 1,
@@ -427,7 +407,7 @@
     },
     {
       "key": "鸭鸭",
-      "name": "鸭鸭 | 采集 |6.4M|159ms",
+      "name": "鸭鸭 | 采集 |6.2M|220ms",
       "type": 1,
       "api": "https://cj.yayazy.net/api.php/provide/vod/",
       "searchable": 1,
@@ -436,7 +416,7 @@
     },
     {
       "key": "魔都",
-      "name": "魔都 | 采集 |6.2M|199ms",
+      "name": "魔都 | 采集 |6.0M|278ms",
       "type": 1,
       "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
       "searchable": 1,
@@ -445,7 +425,7 @@
     },
     {
       "key": "百度",
-      "name": "百度 | 采集 |6.1M|157ms",
+      "name": "百度 | 采集 |5.9M|204ms",
       "type": 1,
       "api": "https://api.apibdzy.com/api.php/provide/vod/",
       "searchable": 1,
@@ -454,7 +434,7 @@
     },
     {
       "key": "百度",
-      "name": "百度 | 采集 |6.1M|307ms",
+      "name": "百度 | 采集 |5.9M|244ms",
       "type": 1,
       "api": "https://api.apibdzy.com/api.php/provide/vod/",
       "searchable": 1,
@@ -462,8 +442,17 @@
       "changeable": 1
     },
     {
+      "key": "电影天堂",
+      "name": "天堂 | 采集 |5.8M|190ms",
+      "type": 1,
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
       "key": "红牛",
-      "name": "红牛 | 采集 |6.0M|41ms",
+      "name": "红牛 | 采集 |5.7M|88ms",
       "type": 1,
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
       "searchable": 1,
@@ -472,25 +461,16 @@
     },
     {
       "key": "非凡",
-      "name": "非凡 | 采集 |5.9M|515ms",
+      "name": "非凡 | 采集 |5.7M|536ms",
       "type": 1,
-      "api": "http://api.ffzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "电影天堂",
-      "name": "天堂 | 采集 |5.7M|162ms",
-      "type": 1,
-      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
     },
     {
       "key": "py_4KAV",
-      "name": "4KAV[py] |5.0M|49ms",
+      "name": "4KAV[py] |5.0M|134ms",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/4KAV.py",
       "ext": {},
@@ -499,10 +479,39 @@
       "changeable": 1
     },
     {
+      "key": "py_pufferfish",
+      "name": "河豚[py] |3.4M|132ms",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/pufferfish.py",
+      "ext": {},
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "py_kkys",
+      "name": "可可追剧[py] |1.1M|129ms",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/main/py/kkys.py",
+      "ext": {},
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
       "key": "优质",
-      "name": "优质 | 采集 |3.8M|566ms",
+      "name": "优质 | 采集 |864K|563ms",
       "type": 1,
       "api": "https://api.yyzy-tv.vip/inc/apijson.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "如意",
+      "name": "如意 | 采集 |545K|940ms",
+      "type": 1,
+      "api": "https://cj.rycjapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -564,17 +573,8 @@
       "changeable": 1
     },
     {
-      "key": "如意",
-      "name": "如意 | 采集 |359K|902ms",
-      "type": 1,
-      "api": "https://cj.rycjapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
       "key": "巨量",
-      "name": "巨量 | 采集 |266K|878ms",
+      "name": "巨量 | 采集 |194K|1.2s",
       "type": 1,
       "api": "https://api.juliang.live/api/provide/vod/",
       "searchable": 1,
