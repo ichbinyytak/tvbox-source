@@ -1,10 +1,10 @@
 {
-  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005",
+  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/fd42f17c8d38ac452e0ae01adf5ffaa6.jpg;md5;f9eec120d4f378ea98005b85d7fd9f9c",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "sites": [
     {
       "key": "点我切源",
-      "name": "片单┃ <修复所有>",
+      "name": "片单┃ <Fix夸父 AI 瓜子>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -13,19 +13,8 @@
       "changeable": 1
     },
     {
-      "key": "热播",
-      "name": "📺热播┃多线 |2.2M|783ms",
-      "type": 3,
-      "api": "csp_AppTTGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "uqGL1bNENExT7/hGxpSE5qU="
-    },
-    {
       "key": "厂长",
-      "name": "📔厂长┃不卡 |2.2M|1.1s",
+      "name": "📔厂长┃不卡 |2.2M|974ms",
       "type": 3,
       "api": "csp_NewCzGuard",
       "timeout": 10,
@@ -33,6 +22,17 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
+    },
+    {
+      "key": "热播",
+      "name": "📺热播┃多线 |2.2M|1.1s",
+      "type": 3,
+      "api": "csp_AppTTGuard",
+      "timeout": 10,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "uqGL1bNENExT7/hGxpSE5qU="
     },
     {
       "key": "爱刷",
@@ -47,6 +47,15 @@
         "ratio": 1.597
       },
       "ext": {}
+    },
+    {
+      "key": "AiDj",
+      "name": "❤️AI剧┃弹幕",
+      "type": 3,
+      "api": "csp_AiDjGuard",
+      "quickSearch": 1,
+      "searchable": 1,
+      "changeable": 1
     },
     {
       "key": "粤迷",
@@ -102,21 +111,6 @@
       "changeable": 1
     },
     {
-      "key": "AiDj",
-      "name": "❤️AI剧┃弹幕",
-      "type": 3,
-      "api": "csp_AiDjGuard",
-      "ext": {
-        "type": "video",
-        "name": "短剧",
-        "danMu": false
-      },
-      "indexs": 0,
-      "quickSearch": 1,
-      "searchable": 1,
-      "changeable": 1
-    },
-    {
       "key": "多多",
       "name": "🏀多多┃回放",
       "type": 3,
@@ -143,7 +137,7 @@
     },
     {
       "key": "瓜子",
-      "name": "👀瓜子┃不卡 |464K|210ms",
+      "name": "👀瓜子┃不卡 |464K|94ms",
       "type": 3,
       "api": "csp_AppgzGuard",
       "timeout": 15,
@@ -153,7 +147,7 @@
     },
     {
       "key": "比特",
-      "name": "🍄比特┃不卡 |375K|763ms",
+      "name": "🍄比特┃不卡 |378K|717ms",
       "type": 3,
       "api": "csp_BttwooGuard",
       "timeout": 10,
@@ -237,15 +231,6 @@
       "ext": "https://www.xb6v.com/"
     },
     {
-      "key": "YGP",
-      "name": "🚀荐影┃预告片 |非影",
-      "type": 3,
-      "api": "csp_YGPGuard",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0
-    },
-    {
       "key": "alllive",
       "name": "🎮一直播┃直播 |非影",
       "type": 3,
@@ -286,10 +271,10 @@
       "changeable": 1
     },
     {
-      "key": "看球",
-      "name": "⚽八八┃看球 |非影",
+      "key": "九五",
+      "name": "⚽九五┃看球 |非影",
       "type": 3,
-      "api": "csp_KanqiuGuard",
+      "api": "csp_K9580Guard",
       "timeout": 10,
       "searchable": 0,
       "changeable": 0,

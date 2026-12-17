@@ -21,7 +21,7 @@
       "quickSearch": 1
     },
     {
-      "name": "🏭厂长 |2.2M|906ms",
+      "name": "🏭厂长 |2.2M|592ms",
       "key": "Czzy",
       "type": 3,
       "api": "csp_CzzyAmns",
@@ -34,7 +34,7 @@
     },
     {
       "key": "天天",
-      "name": "⛅热播 |2.2M|1.3s",
+      "name": "⛅热播 |2.2M|985ms",
       "type": 3,
       "api": "csp_TTian",
       "searchable": 1,
@@ -411,7 +411,7 @@
       "changeable": 1
     },
     {
-      "name": "🍉瓜子 |464K|358ms",
+      "name": "🍉瓜子 |464K|372ms",
       "key": "csp_Guazi",
       "type": 3,
       "api": "csp_GuaziAmns",
