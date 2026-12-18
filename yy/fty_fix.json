@@ -1,5 +1,5 @@
 {
-  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/0ad43e51fb72528553afaed4498ae5a0.jpg;md5;e92ad96b0da5e4f352274fd3432d7206",
+  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "sites": [
     {
@@ -13,19 +13,8 @@
       "changeable": 1
     },
     {
-      "key": "热播",
-      "name": "📺热播┃多线 |2.2M|811ms",
-      "type": 3,
-      "api": "csp_AppTTGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "uqGL1bNENExT7/hGxpSE5qU="
-    },
-    {
       "key": "厂长",
-      "name": "📔厂长┃不卡 |2.2M|1.1s",
+      "name": "📔厂长┃不卡 |2.2M|870ms",
       "type": 3,
       "api": "csp_NewCzGuard",
       "timeout": 10,
@@ -33,6 +22,17 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
+    },
+    {
+      "key": "热播",
+      "name": "📺热播┃多线 |2.2M|942ms",
+      "type": 3,
+      "api": "csp_AppTTGuard",
+      "timeout": 10,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "uqGL1bNENExT7/hGxpSE5qU="
     },
     {
       "key": "爱刷",
@@ -137,7 +137,7 @@
     },
     {
       "key": "瓜子",
-      "name": "👀瓜子┃不卡 |464K|589ms",
+      "name": "👀瓜子┃不卡 |464K|669ms",
       "type": 3,
       "api": "csp_AppgzGuard",
       "timeout": 15,
@@ -147,7 +147,7 @@
     },
     {
       "key": "比特",
-      "name": "🍄比特┃不卡 |359K|703ms",
+      "name": "🍄比特┃不卡 |442K|601ms",
       "type": 3,
       "api": "csp_BttwooGuard",
       "timeout": 10,
