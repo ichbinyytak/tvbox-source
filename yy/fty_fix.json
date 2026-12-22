@@ -13,19 +13,8 @@
       "changeable": 1
     },
     {
-      "key": "热播",
-      "name": "📺热播┃多线 |2.2M|821ms",
-      "type": 3,
-      "api": "csp_AppTTGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "uqGL1bNENExT7/hGxpSE5qU="
-    },
-    {
       "key": "厂长",
-      "name": "📔厂长┃不卡 |2.2M|859ms",
+      "name": "📔厂长┃不卡 |2.2M|755ms",
       "type": 3,
       "api": "csp_NewCzGuard",
       "timeout": 10,
@@ -33,6 +22,17 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
+    },
+    {
+      "key": "热播",
+      "name": "📺热播┃多线 |2.2M|814ms",
+      "type": 3,
+      "api": "csp_AppTTGuard",
+      "timeout": 10,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "uqGL1bNENExT7/hGxpSE5qU="
     },
     {
       "key": "爱刷",
@@ -137,7 +137,7 @@
     },
     {
       "key": "瓜子",
-      "name": "👀瓜子┃不卡 |464K|434ms",
+      "name": "👀瓜子┃不卡 |464K|131ms",
       "type": 3,
       "api": "csp_AppgzGuard",
       "timeout": 15,
@@ -147,7 +147,7 @@
     },
     {
       "key": "比特",
-      "name": "🍄比特┃不卡 |320K|772ms",
+      "name": "🍄比特┃不卡 |362K|706ms",
       "type": 3,
       "api": "csp_BttwooGuard",
       "timeout": 10,
