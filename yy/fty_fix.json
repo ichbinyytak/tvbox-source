@@ -1,10 +1,10 @@
 {
-  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb",
+  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/29274aabc93ee5a8d371441eeecc9245.jpg;md5;f78e7f35f6e342f27de9e855799248bd",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "sites": [
     {
       "key": "点我切源",
-      "name": "片单┃ <Fix夸父AI瓜子看球>",
+      "name": "片单┃ <Fix所有>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -14,7 +14,7 @@
     },
     {
       "key": "厂长",
-      "name": "📔厂长┃不卡 |2.2M|755ms",
+      "name": "📔厂长┃不卡 |2.2M|1.0s",
       "type": 3,
       "api": "csp_NewCzGuard",
       "timeout": 10,
@@ -25,7 +25,7 @@
     },
     {
       "key": "热播",
-      "name": "📺热播┃多线 |2.2M|814ms",
+      "name": "📺热播┃多线 |2.2M|1.0s",
       "type": 3,
       "api": "csp_AppTTGuard",
       "timeout": 10,
@@ -137,7 +137,7 @@
     },
     {
       "key": "瓜子",
-      "name": "👀瓜子┃不卡 |464K|131ms",
+      "name": "👀瓜子┃不卡 |464K|385ms",
       "type": 3,
       "api": "csp_AppgzGuard",
       "timeout": 15,
@@ -147,7 +147,7 @@
     },
     {
       "key": "比特",
-      "name": "🍄比特┃不卡 |362K|706ms",
+      "name": "🍄比特┃不卡 |326K|771ms",
       "type": 3,
       "api": "csp_BttwooGuard",
       "timeout": 10,
