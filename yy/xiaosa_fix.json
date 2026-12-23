@@ -1,5 +1,5 @@
 {
-  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "logo": "https://pic7.fukit.cn/autoupload/gE6Y0Af2tjXBCNig6CtNDI12_FRYNb81z6UPhMWD8iI/20251224/dJkT/1080X1080/logo.jpg/webp",
   "sites": [
@@ -15,7 +15,7 @@
     },
     {
       "key": "热播影视",
-      "name": "热播 • APP |2.2M|972ms",
+      "name": "热播 • APP |2.2M|772ms",
       "type": 3,
       "api": "csp_AppRJ",
       "searchable": 1,
@@ -207,22 +207,6 @@
       "changeable": 1
     },
     {
-      "key": "蓝鹰",
-      "name": "蓝鹰 • APP",
-      "type": 3,
-      "api": "csp_AppQi",
-      "searchable": 1,
-      "changeable": 1,
-      "ext": {
-        "url": "http://103.217.190.91:5566",
-        "dataKey": "hagYExMdMkeWfemK",
-        "dataIv": "hagYExMdMkeWfemK",
-        "init": "initV122",
-        "ua": "okhttp/3.10.0"
-      },
-      "quickSearch": 1
-    },
-    {
       "key": "三六零",
       "name": "三六零 • 视频",
       "type": 3,
@@ -357,7 +341,7 @@
     },
     {
       "key": "瓜子影视",
-      "name": "瓜子 • 影视 |464K|270ms",
+      "name": "瓜子 • 影视 |464K|261ms",
       "type": 3,
       "api": "csp_Gz360",
       "ext": {
@@ -379,7 +363,7 @@
     },
     {
       "key": "旺旺影视",
-      "name": "旺旺 • 影视 |174K|1.1s",
+      "name": "旺旺 • 影视 |181K|1.3s",
       "type": 3,
       "api": "csp_Wwys",
       "ext": "https://vip.wwgz.cn:5200",
@@ -958,6 +942,21 @@
       "style": {
         "type": "rect",
         "ratio": 1.618
+      }
+    },
+    {
+      "key": "蓝鹰",
+      "name": "蓝鹰 • APP |盘",
+      "type": 3,
+      "api": "csp_AppQi",
+      "searchable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": "https://xinlanyinghb.oss-cn-wuhan-lr.aliyuncs.com/lysjzx.txt",
+        "dataKey": "URTv126FWgep6QQy",
+        "dataIv": "URTv126FWgep6QQy",
+        "init": "initV122",
+        "ua": "okhttp/3.10.0"
       }
     },
     {
