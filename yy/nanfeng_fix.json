@@ -21,8 +21,20 @@
       "quickSearch": 1
     },
     {
+      "name": "🏭厂长 |2.2M|799ms",
+      "key": "Czzy",
+      "type": 3,
+      "api": "csp_CzzyAmns",
+      "searchable": 1,
+      "filterable": 1,
+      "quickSearch": 1,
+      "ext": "Czzy",
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png",
+      "changeable": 1
+    },
+    {
       "key": "天天",
-      "name": "⛅热播 |2.2M|770ms",
+      "name": "⛅热播 |2.2M|1.4s",
       "type": 3,
       "api": "csp_TTian",
       "searchable": 1,
@@ -32,15 +44,14 @@
       "changeable": 1
     },
     {
-      "name": "🏭厂长 |2.2M|939ms",
-      "key": "Czzy",
+      "key": "金牌",
+      "name": "🥇金牌",
       "type": 3,
-      "api": "csp_CzzyAmns",
+      "api": "csp_Jpys",
       "searchable": 1,
-      "filterable": 1,
       "quickSearch": 1,
-      "ext": "Czzy",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png",
+      "filterable": 1,
+      "ext": "7lj763gg402i7942463j9j9jg355969gl7g6ij45j8i73l2k5l",
       "changeable": 1
     },
     {
@@ -411,7 +422,7 @@
       "changeable": 1
     },
     {
-      "name": "🍉瓜子 |464K|304ms",
+      "name": "🍉瓜子 |464K|428ms",
       "key": "csp_Guazi",
       "type": 3,
       "api": "csp_GuaziAmns",

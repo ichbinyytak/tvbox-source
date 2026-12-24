@@ -1,5 +1,5 @@
 {
-  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "logo": "https://pic7.fukit.cn/autoupload/gE6Y0Af2tjXBCNig6CtNDI12_FRYNb81z6UPhMWD8iI/20251224/dJkT/1080X1080/logo.jpg/webp",
   "sites": [
@@ -15,7 +15,7 @@
     },
     {
       "key": "热播影视",
-      "name": "热播 • APP |2.2M|758ms",
+      "name": "热播 • APP |2.2M|1.1s",
       "type": 3,
       "api": "csp_AppRJ",
       "searchable": 1,
@@ -41,6 +41,16 @@
       "name": "天鹅 • APP",
       "type": 3,
       "api": "csp_AppTe",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "看么",
+      "name": "看么 • APP",
+      "type": 3,
+      "api": "csp_KanJuMe",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -207,6 +217,20 @@
       "changeable": 1
     },
     {
+      "key": "星缘",
+      "name": "星梦 • APP",
+      "type": 3,
+      "api": "csp_AppGet",
+      "searchable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": "https://ys.vidz.asia/yz.txt",
+        "dataKey": "29f93259f461f29c",
+        "dataIv": "29f93259f461f29c"
+      },
+      "quickSearch": 1
+    },
+    {
       "key": "三六零",
       "name": "三六零 • 视频",
       "type": 3,
@@ -341,7 +365,7 @@
     },
     {
       "key": "瓜子影视",
-      "name": "瓜子 • 影视 |464K|193ms",
+      "name": "瓜子 • 影视 |464K|474ms",
       "type": 3,
       "api": "csp_Gz360",
       "ext": {
@@ -363,7 +387,7 @@
     },
     {
       "key": "旺旺影视",
-      "name": "旺旺 • 影视 |192K|1.8s",
+      "name": "旺旺 • 影视 |157K|1.6s",
       "type": 3,
       "api": "csp_Wwys",
       "ext": "https://vip.wwgz.cn:5200",
@@ -1194,8 +1218,8 @@
       "quickSearch": 1,
       "ext": {
         "site": [
-          "https://www.hdmoli.me",
-          "https://www.hdmoli.org"
+          "https://www.hdmoli.com",
+          "https://www.hdmoli.pro"
         ]
       },
       "timeout": 60
