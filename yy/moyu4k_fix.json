@@ -1,5 +1,5 @@
 {
-  "spider": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar;md5;322eb74e7c0bb9d768e690f13ece6af1",
+  "spider": "https://qiniu.gongxueyun.com/upload/5077494/2026-12-27/leave/354761303_2_1798397097418.jar;md5;d0f1cc355d1650c763568b79963658b8",
   "logo": "https://modelscope-resouces.oss-cn-zhangjiakou.aliyuncs.com/avatar%2Ff5309172-1af6-4c4f-a1c5-a4773a1cc718.gif",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "sites": [
@@ -21,8 +21,21 @@
       "changeable": 1
     },
     {
+      "key": "Rebo",
+      "name": "🍓┆热播┆APP |2.2M|846ms",
+      "type": 3,
+      "api": "csp_AppRJ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {
+        "url": "http://v.rbotv.cn"
+      },
+      "changeable": 1
+    },
+    {
       "key": "CZ",
-      "name": "🏭┆厂长┆影视 |2.2M|645ms",
+      "name": "🏭┆厂长┆影视 |2.2M|1.4s",
       "type": 3,
       "api": "csp_CZ",
       "searchable": 1,
@@ -41,41 +54,56 @@
       "changeable": 1
     },
     {
-      "key": "Rebo",
-      "name": "🍓┆热播┆APP |2.2M|924ms",
+      "key": "Ljzx",
+      "name": "🥹┆泪鉴┆真心",
       "type": 3,
-      "api": "csp_AppRJ",
+      "api": "csp_Ljzx",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "AUsWSgff0c6jGae+DgzzrmL//T66h91EuWGeO2eAjxTC4zw50+fc/T1SHcunSgUFNYfwXhPw+14787BJRcckMPcqwbeMD9xTIseUaFie7tBlZl2UtBVCju9AR5AoYXT7uCaoi3Ec33fOBvxVJp12mJE=",
+      "changeable": 1
+    },
+    {
+      "key": "Hzby",
+      "name": "❄️┆寒知┆别意",
+      "type": 3,
+      "api": "csp_Hzby",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "ASxSYnWsH5Dx+2covLn5QUPBc/JnQIotnhkD5FZxqZyhDZO3lWqWO3wHPzcw2TqwLwZiLvCsinvSSrUhBw4VkiveDqDO4PnMsMpT0LpmisMiBnhsfErM9RbPRyl/wlnhZNBgeslnK9dW2tctPy9x/aFoVE2unNBBxlIA62YfVtUvDCRK8Z+dCwxE8zAvE1024Q==",
+      "changeable": 1
+    },
+    {
+      "key": "yezi",
+      "name": "🥥┆椰子┆4K",
+      "type": 3,
+      "api": "csp_YeZi",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
       "ext": {
-        "url": "http://v.rbotv.cn"
+        "host": "https://yezi1.xn--vhq504a1oxpsijky.com",
+        "search_domain": "https://yezi2.xn--vhq504a1oxpsijky.com"
       },
       "changeable": 1
     },
     {
-      "key": "泡沫",
-      "name": "🫧┆泡沫┆4K",
+      "key": "youzitv",
+      "name": "🍊┆青柚┆4K",
       "type": 3,
-      "api": "csp_Pomo",
+      "api": "csp_QingYou",
       "searchable": 1,
       "quickSearch": 1,
-      "ext": {
-        "site": [
-          "https://pomo.mom",
-          "https://pomo4k.mom",
-          "https://www.omo1.cc",
-          "https://www.omo2.cc",
-          "https://www.omo3.cc"
-        ]
-      },
+      "filterable": 1,
       "changeable": 1
     },
     {
-      "key": "huisong",
-      "name": "🌫┆灰松┆4K",
+      "key": "qingyundu",
+      "name": "⛵┆云帆┆4K",
       "type": 3,
-      "api": "csp_HuiSong",
+      "api": "csp_YunFan",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -140,10 +168,10 @@
       "changeable": 1
     },
     {
-      "key": "liubai",
-      "name": "📄┆留白┆APP",
+      "key": "tanju",
+      "name": "🎞️┆寻影┆APP",
       "type": 3,
-      "api": "csp_LiuBai",
+      "api": "csp_XunYing",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -193,16 +221,6 @@
       "changeable": 1
     },
     {
-      "key": "枕霜",
-      "name": "❄️┆枕霜┆APP",
-      "api": "csp_AppUn",
-      "type": 3,
-      "ext": "AeASErCSJMOF0Xw9PHcqtmQvxLPeMiNHsgYcOpoJv+QPkoHD5GuWi8qUxUoUCl2NSqJbO6K8lTKZy/cndbjKkRS76f938JemWIYW4wTrTb19",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
       "key": "南枝",
       "name": "🌳┆南枝┆APP",
       "api": "csp_AppUn",
@@ -220,6 +238,24 @@
       "ext": "AZ+y7bFHCW6D6K/XNnZMxwLeiZcDWfkf/sjHjlUMzm47lBlSHZSwhdsor6Pv8hII3qCBjkl3aGbCmzxR5evblfqYmz2yEdUkva2HLPWGwUf0",
       "searchable": 1,
       "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "泡沫",
+      "name": "🫧┆泡沫┆4K",
+      "type": 3,
+      "api": "csp_Pomo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": {
+        "site": [
+          "https://pomo.mom",
+          "https://pomo4k.mom",
+          "https://www.omo1.cc",
+          "https://www.omo2.cc",
+          "https://www.omo3.cc"
+        ]
+      },
       "changeable": 1
     },
     {
@@ -267,16 +303,20 @@
     },
     {
       "key": "Guazi",
-      "name": "🍉┆瓜子┆影视 |464K|243ms",
+      "name": "🍉┆瓜子┆影视 |464K|283ms",
       "type": 3,
       "api": "csp_Guazi",
       "searchable": 1,
+      "filterable": 1,
       "ext": {
         "site": [
-          "https://sdapi.wjwyms.com",
+          "https://api.anctjd.com",
           "https://apinew.uozvr.com",
-          "https://apinew.qksov.com",
-          "https://apinew.qwepe.com"
+          "https://api.w32z7vtd.com",
+          "https://gzapi.45366fut.com",
+          "https://gzapi.n55zw7th.com",
+          "https://gzapi.tt9butrf.com",
+          "https://gzapi.unggfd5u.com"
         ]
       },
       "quickSearch": 1,
@@ -284,7 +324,7 @@
     },
     {
       "key": "Wwys",
-      "name": "🍙┆糯米┆影视 |181K|3.4s",
+      "name": "🍙┆糯米┆影视 |99K|2.4s",
       "type": 3,
       "api": "csp_Wwys",
       "searchable": 1,
@@ -417,6 +457,19 @@
       "changeable": 1,
       "filterable": 1,
       "ext": "AV/UygNtgwmTpZbIyKVEBdpJ4872Ccpxu/cZ2/maJ40kzFNmwRLYY1O27iGT9xQYtOU1sPTJCwvJ6l9TNbm/wPw="
+    },
+    {
+      "key": "nivii",
+      "name": "🐳┆星鲸┆动漫 |非影",
+      "type": 3,
+      "api": "csp_XingJing",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "mimo": "",
+        "custom": ""
+      }
     },
     {
       "key": "FanShu",
@@ -820,16 +873,6 @@
       "ext": "AS6CG3e6+PZDJZA3K9cL6qsYWi0cvd2RNJE59TbwNwF89iOAP9GnrS3A9hNRtjegGX64hy4JbRXrJSmx2hnMhxlQEu1IvvMnlNR+wYD26b22"
     },
     {
-      "key": "TangPing",
-      "name": "🛋️┆躺平┆4K |盘",
-      "type": 3,
-      "api": "csp_TangPing",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "AWDhbWz6wW1X+XkZpL+oN0gooD6VYUohq7+32PfM0JXQQala3fUGH4UADEGrckRqPZRqsn7Sh79MVhn/eRT0S9I="
-    },
-    {
       "key": "LaiChuang",
       "name": "🛏️┆赖床┆4K |盘",
       "type": 3,
@@ -838,16 +881,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "AcRMLOkbSszFZcbXtk/8kcAiTOVDGD2UxZDfACqNidMMREoLgJlpkQZbmZ6jlyAL/bX6XyPbzNDgakv2QTO9ZRQ="
-    },
-    {
-      "key": "bandeng",
-      "name": "🪑┆板凳┆4K |盘",
-      "type": 3,
-      "api": "csp_BanDeng",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "AR02ylZN5Zg4+wZ9ozf4TY9gYIlRulspRpnMOL7IjuBteF28B2fs/k96HiraTmA+Cr0JzK16OwuwVW+wfoyviMo="
     },
     {
       "key": "xiaozuo",
@@ -872,26 +905,6 @@
         "site": "https://kanju.ai",
         "playname": "ly"
       }
-    },
-    {
-      "key": "嗑剧",
-      "name": "🍿┆嗑剧┆4K |盘",
-      "type": 3,
-      "api": "csp_NiuLai",
-      "searchable": 1,
-      "filterable": 1,
-      "changeable": 0,
-      "ext": "AZBoM77+RGJmbpxUEbgaZZyGV1wB+tNpE6BB5X235zokQKOVzoS2fwYe6Itt5kQh1cdQtU7GDcur9XBtEdU9IgGtU2IOUx3MMpFbegjzQVqn"
-    },
-    {
-      "key": "凝光",
-      "name": "✨┆凝光┆4K |盘",
-      "type": 3,
-      "api": "csp_NiuLai",
-      "searchable": 1,
-      "filterable": 1,
-      "changeable": 0,
-      "ext": "ATAbXJB1jetzuf6LLL3U/6rkkLeXB/R13wZHyAZpDHFL8K1E1VSV3g2x+Soh1fqbQvkJF+7No+FcJtn8RcQOqgIwheOyXdRlJwXxMrO+wBv7qQlqmnbJiylTm1EEzBjzTg=="
     },
     {
       "key": "长泽",
@@ -933,20 +946,6 @@
       "api": "csp_KZN",
       "searchable": 1,
       "changeable": 1
-    },
-    {
-      "key": "SeedHub",
-      "name": "🌱┆Seed┆4K |盘",
-      "type": 3,
-      "api": "csp_SeedHub",
-      "searchable": 1,
-      "ext": {
-        "site": [
-          "https://seedog.cc",
-          "https://seeduck.cc",
-          "https://hubdog.cc"
-        ]
-      }
     },
     {
       "key": "PanWebShare123",

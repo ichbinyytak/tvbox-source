@@ -15,7 +15,7 @@
     },
     {
       "key": "热播影视",
-      "name": "热播 • APP |2.2M|1.0s",
+      "name": "热播 • APP |2.2M|755ms",
       "type": 3,
       "api": "csp_AppRJ",
       "searchable": 1,
@@ -391,7 +391,7 @@
     },
     {
       "key": "瓜子影视",
-      "name": "瓜子 • 影视 |464K|308ms",
+      "name": "瓜子 • 影视 |464K|63ms",
       "type": 3,
       "api": "csp_Gz360",
       "ext": {
@@ -413,7 +413,7 @@
     },
     {
       "key": "旺旺影视",
-      "name": "旺旺 • 影视 |61K|2.8s",
+      "name": "旺旺 • 影视 |157K|1.5s",
       "type": 3,
       "api": "csp_Wwys",
       "ext": "https://vip.wwgz.cn:5200",
