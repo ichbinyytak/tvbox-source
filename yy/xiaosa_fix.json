@@ -15,7 +15,7 @@
     },
     {
       "key": "热播影视",
-      "name": "热播 • APP |2.2M|1.1s",
+      "name": "热播 • APP |2.2M|951ms",
       "type": 3,
       "api": "csp_AppRJ",
       "searchable": 1,
@@ -390,11 +390,23 @@
       }
     },
     {
-      "key": "旺旺影视",
-      "name": "旺旺 • 影视 |200K|1.5s",
+      "key": "瓜子影视",
+      "name": "瓜子 • 影视 |464K|210ms",
       "type": 3,
-      "api": "csp_Wwys",
-      "ext": "https://vip.wwgz.cn:5200",
+      "api": "csp_Gz360",
+      "ext": {
+        "site": [
+          "https://sdapi.wjwyms.com",
+          "https://apinew.uozvr.com",
+          "https://api.w32z7vtd.com",
+          "https://apinew.qksov.com",
+          "https://apinew.qwepe.com",
+          "https://gzapi.45366fut.com",
+          "https://gzapi.n55zw7th.com",
+          "https://gzapi.tt9butrf.com",
+          "https://gzapi.unggfd5u.com"
+        ]
+      },
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -417,23 +429,11 @@
       "changeable": 1
     },
     {
-      "key": "瓜子影视",
-      "name": "瓜子 • 影视 |0",
+      "key": "旺旺影视",
+      "name": "旺旺 • 影视 |0",
       "type": 3,
-      "api": "csp_Gz360",
-      "ext": {
-        "site": [
-          "https://sdapi.wjwyms.com",
-          "https://apinew.uozvr.com",
-          "https://api.w32z7vtd.com",
-          "https://apinew.qksov.com",
-          "https://apinew.qwepe.com",
-          "https://gzapi.45366fut.com",
-          "https://gzapi.n55zw7th.com",
-          "https://gzapi.tt9butrf.com",
-          "https://gzapi.unggfd5u.com"
-        ]
-      },
+      "api": "csp_Wwys",
+      "ext": "https://vip.wwgz.cn:5200",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
