@@ -15,7 +15,7 @@
     },
     {
       "key": "tv_back-023_csp_SNzy",
-      "name": "🐉┃索尼┃高清·ok线路1 |6.4M|68ms",
+      "name": "🐉┃索尼┃高清·ok线路1 |6.3M|40ms",
       "type": 1,
       "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
@@ -52,7 +52,7 @@
     },
     {
       "key": "厂长影视",
-      "name": "厂长 • 影视 |2.2M|467ms",
+      "name": "厂长 • 影视 |2.2M|115ms",
       "type": 3,
       "api": "csp_Czsapp",
       "searchable": 1,
@@ -62,8 +62,18 @@
       "changeable": 1
     },
     {
+      "key": "tv_pref-001_WexAiReBo",
+      "name": "💥热播┃秒播💥·王二小 |2.2M|431ms",
+      "type": 3,
+      "api": "csp_WexAiReBoGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg"
+    },
+    {
       "key": "热播影视",
-      "name": "热播 • APP |2.2M|1.2s",
+      "name": "热播 • APP |2.2M|1.5s",
       "type": 3,
       "api": "csp_AppRJ",
       "searchable": 1,
@@ -73,16 +83,6 @@
         "url": "http://v.rbotv.cn"
       },
       "changeable": 1
-    },
-    {
-      "key": "tv_pref-001_WexAiReBo",
-      "name": "💥热播┃秒播💥·王二小 |2.2M|1.2s",
-      "type": 3,
-      "api": "csp_WexAiReBoGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg"
     },
     {
       "key": "人人",
@@ -529,7 +529,7 @@
     },
     {
       "key": "tv_pref-001_WexAiGuaZi",
-      "name": "💥瓜子┃秒播💥·王二小 |464K|448ms",
+      "name": "💥瓜子┃秒播💥·王二小 |464K|153ms",
       "type": 3,
       "api": "csp_WexAiGuaZiGuard",
       "searchable": 1,
@@ -539,7 +539,7 @@
     },
     {
       "key": "csp_Gz360",
-      "name": "🍉瓜子｜影视 |464K|481ms",
+      "name": "🍉瓜子｜影视 |464K|179ms",
       "type": 3,
       "timeout": 12,
       "searchable": 1,
