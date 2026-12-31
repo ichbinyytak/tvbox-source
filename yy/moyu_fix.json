@@ -21,21 +21,8 @@
       "changeable": 1
     },
     {
-      "key": "Rebo",
-      "name": "🍓┆热播┆APP |2.2M|832ms",
-      "type": 3,
-      "api": "csp_AppRJ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": {
-        "url": "http://v.rbotv.cn"
-      },
-      "changeable": 1
-    },
-    {
       "key": "CZ",
-      "name": "🏭┆厂长┆影视 |2.2M|854ms",
+      "name": "🏭┆厂长┆影视 |2.2M|796ms",
       "type": 3,
       "api": "csp_CZ",
       "searchable": 1,
@@ -50,6 +37,19 @@
           "https://czzy.top",
           "https://www.4kcz.com"
         ]
+      },
+      "changeable": 1
+    },
+    {
+      "key": "Rebo",
+      "name": "🍓┆热播┆APP |2.2M|1.1s",
+      "type": 3,
+      "api": "csp_AppRJ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {
+        "url": "http://v.rbotv.cn"
       },
       "changeable": 1
     },
@@ -303,7 +303,7 @@
     },
     {
       "key": "Guazi",
-      "name": "🍉┆瓜子┆影视 |464K|646ms",
+      "name": "🍉┆瓜子┆影视 |464K|204ms",
       "type": 3,
       "api": "csp_Guazi",
       "searchable": 1,
@@ -324,7 +324,7 @@
     },
     {
       "key": "Wwys",
-      "name": "🍙┆糯米┆影视 |32K|3.4s",
+      "name": "🍙┆糯米┆影视 |223K|2.5s",
       "type": 3,
       "api": "csp_Wwys",
       "searchable": 1,

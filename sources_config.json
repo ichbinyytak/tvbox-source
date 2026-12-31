@@ -96,11 +96,12 @@
     {
       "key": "eyh",
       "name": "二月红",
-      "enabled": true,
+      "enabled": false,
       "role": "main",
       "urls": [
         "https://700sjro44343.vicp.fun/eggp/0211/tv.json"
-      ]
+      ],
+      "reason": "已停更超过一个月 (已断更 31 天)"
     },
     {
       "key": "niu2",

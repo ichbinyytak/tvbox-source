@@ -29,7 +29,7 @@
     },
     {
       "key": "WexAiReBo",
-      "name": "💥热播┃秒播💥 |2.2M|570ms",
+      "name": "💥热播┃秒播💥 |2.2M|641ms",
       "type": 3,
       "api": "csp_WexAiReBoGuard",
       "searchable": 1,
@@ -233,7 +233,7 @@
     },
     {
       "key": "WexAiGuaZi",
-      "name": "💥瓜子┃秒播💥 |464K|576ms",
+      "name": "💥瓜子┃秒播💥 |464K|56ms",
       "type": 3,
       "api": "csp_WexAiGuaZiGuard",
       "searchable": 1,
