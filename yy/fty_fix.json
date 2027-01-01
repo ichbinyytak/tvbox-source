@@ -14,7 +14,7 @@
     },
     {
       "key": "热播",
-      "name": "📺热播┃多线 |2.2M|564ms",
+      "name": "📺热播┃多线 |2.2M|988ms",
       "type": 3,
       "api": "csp_AppTTGuard",
       "timeout": 10,
@@ -25,21 +25,11 @@
     },
     {
       "key": "厂长",
-      "name": "📔厂长┃不卡 |2.2M|671ms",
+      "name": "📔厂长┃不卡 |2.2M|1.0s",
       "type": 3,
       "api": "csp_NewCzGuard",
       "timeout": 10,
       "playerType": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "比特",
-      "name": "🍄比特┃不卡 |501K|536ms",
-      "type": 3,
-      "api": "csp_BttwooGuard",
-      "timeout": 10,
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -147,7 +137,7 @@
     },
     {
       "key": "瓜子",
-      "name": "👀瓜子┃不卡 |464K|435ms",
+      "name": "👀瓜子┃不卡 |464K|477ms",
       "type": 3,
       "api": "csp_AppgzGuard",
       "timeout": 15,
@@ -156,8 +146,18 @@
       "changeable": 1
     },
     {
+      "key": "比特",
+      "name": "🍄比特┃不卡 |360K|705ms",
+      "type": 3,
+      "api": "csp_BttwooGuard",
+      "timeout": 10,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
       "key": "糯米",
-      "name": "🍓糯米┃秒播 |260K|447ms",
+      "name": "🍓糯米┃秒播 |248K|255ms",
       "type": 3,
       "api": "csp_NmyswvGuard",
       "timeout": 15,

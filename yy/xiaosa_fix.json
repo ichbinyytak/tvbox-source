@@ -1,11 +1,11 @@
 {
-  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "logo": "https://pic7.fukit.cn/autoupload/gE6Y0Af2tjXBCNig6CtNDI12_FRYNb81z6UPhMWD8iI/20251224/dJkT/1080X1080/logo.jpg/webp",
   "sites": [
     {
       "key": "豆瓣",
-      "name": "豆瓣 • 首页",
+      "name": "元旦 • 快乐",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
@@ -15,7 +15,7 @@
     },
     {
       "key": "热播影视",
-      "name": "热播 • APP |2.2M|501ms",
+      "name": "热播 • APP |2.2M|227ms",
       "type": 3,
       "api": "csp_AppRJ",
       "searchable": 1,
@@ -24,36 +24,6 @@
       "ext": {
         "url": "http://v.rbotv.cn"
       },
-      "changeable": 1
-    },
-    {
-      "key": "一起影视",
-      "name": "一起 • APP",
-      "type": 3,
-      "api": "csp_AppYQK",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "changeable": 1
-    },
-    {
-      "key": "天鹅",
-      "name": "天鹅 • APP",
-      "type": 3,
-      "api": "csp_AppTe",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "changeable": 1
-    },
-    {
-      "key": "看么",
-      "name": "看么 • APP",
-      "type": 3,
-      "api": "csp_KanJuMe",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
       "changeable": 1
     },
     {
@@ -92,27 +62,6 @@
         "x_client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
         "web-sign": "ddtvf65f3a83d8d9ad6f"
       },
-      "changeable": 1
-    },
-    {
-      "key": "师兄",
-      "name": "师兄 • APP",
-      "type": 3,
-      "api": "csp_AppV7",
-      "ext": {
-        "host": "http://appp.dsx.ac/ndsx.php",
-        "version": "4.0.6",
-        "version_number": "4006",
-        "pk_id": "com.qdsj.zxt.hzjc",
-        "build_time": "1790053427039",
-        "sign_md5": "56a4bb80bd67422e9c5b48f003d445c8",
-        "apk_length": "59954699",
-        "platform": "",
-        "platform_version": "TP1A.220624.014",
-        "user_agent": "Dart/3.11 (dart:io)"
-      },
-      "searchable": 1,
-      "quickSearch": 1,
       "changeable": 1
     },
     {
@@ -397,7 +346,7 @@
     },
     {
       "key": "瓜子影视",
-      "name": "瓜子 • 影视 |464K|627ms",
+      "name": "瓜子 • 影视 |464K|465ms",
       "type": 3,
       "api": "csp_Gz360",
       "ext": {
@@ -418,16 +367,6 @@
       "changeable": 1
     },
     {
-      "key": "旺旺影视",
-      "name": "旺旺 • 影视 |244K|1.0s",
-      "type": 3,
-      "api": "csp_Wwys",
-      "ext": "https://vip.wwgz.cn:5200",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
       "key": "剧圈99",
       "name": "剧圈 • APP |0",
       "type": 3,
@@ -440,6 +379,16 @@
         "buildNumber": "2002",
         "buildSignature": "054FA8DDA4319C6B6A9B954CA5777541C993F00B1B0BD4394F7EDE48184C4594"
       },
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "旺旺影视",
+      "name": "旺旺 • 影视 |0",
+      "type": 3,
+      "api": "csp_Wwys",
+      "ext": "https://vip.wwgz.cn:5200",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -608,14 +557,6 @@
       "style": {
         "type": "list"
       }
-    },
-    {
-      "key": "微微动漫",
-      "name": "微微 • 动漫 |非影",
-      "type": 3,
-      "api": "csp_AnimeVivy",
-      "searchable": 1,
-      "quickSearch": 1
     },
     {
       "key": "稀饭动漫",
