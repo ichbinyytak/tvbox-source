@@ -26,16 +26,6 @@
       "quickSearch": 1
     },
     {
-      "key": "csp_Gz360",
-      "name": "🍉┃瓜子┃影视 |2.6M|2.0s",
-      "type": 3,
-      "api": "csp_Gz360",
-      "playerType": 2,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
       "key": "干饭",
       "name": "🍚┃干饭┃APP",
       "type": 3,
@@ -172,8 +162,18 @@
       "changeable": 1
     },
     {
+      "key": "csp_Gz360",
+      "name": "🍉┃瓜子┃影视 |257K|1.8s",
+      "type": 3,
+      "api": "csp_Gz360",
+      "playerType": 2,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
       "key": "csp_Jpys",
-      "name": "🥇️┃金牌┃影视 |101K|846ms",
+      "name": "🥇️┃金牌┃影视 |79K|809ms",
       "type": 3,
       "api": "csp_Jpys",
       "ext": "https://m.vv3nwjk.com",

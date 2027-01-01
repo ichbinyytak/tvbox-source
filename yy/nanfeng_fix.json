@@ -21,7 +21,7 @@
       "quickSearch": 1
     },
     {
-      "name": "🏭厂长 |2.2M|608ms",
+      "name": "🏭厂长 |2.2M|403ms",
       "key": "Czzy",
       "type": 3,
       "api": "csp_CzzyAmns",
@@ -34,7 +34,7 @@
     },
     {
       "key": "天天",
-      "name": "⛅热播 |2.2M|855ms",
+      "name": "⛅热播 |2.2M|525ms",
       "type": 3,
       "api": "csp_TTian",
       "searchable": 1,
@@ -422,7 +422,7 @@
       "changeable": 1
     },
     {
-      "name": "🍉瓜子 |464K|184ms",
+      "name": "🍉瓜子 |464K|533ms",
       "key": "csp_Guazi",
       "type": 3,
       "api": "csp_GuaziAmns",
@@ -1063,7 +1063,7 @@
       "filterable": 0,
       "switchable": 0,
       "ext": {
-        "siteUrl": "https://www.qwmkv.com",
+        "siteUrl": "https://www.xn--7gqrnv16j.com",
         "commonConfig": "https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
       }
     },
