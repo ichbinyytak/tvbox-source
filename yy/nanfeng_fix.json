@@ -21,7 +21,18 @@
       "quickSearch": 1
     },
     {
-      "name": "🏭厂长 |2.2M|604ms",
+      "key": "天天",
+      "name": "⛅热播 |2.2M|983ms",
+      "type": 3,
+      "api": "csp_TTian",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "7lj763gg0939791h1l3888jig44gi291li",
+      "changeable": 1
+    },
+    {
+      "name": "🏭厂长 |2.2M|1.2s",
       "key": "Czzy",
       "type": 3,
       "api": "csp_CzzyAmns",
@@ -30,17 +41,6 @@
       "quickSearch": 1,
       "ext": "Czzy",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/20d9be9e-6e7e-4810-b28a-5be787f56862.png",
-      "changeable": 1
-    },
-    {
-      "key": "天天",
-      "name": "⛅热播 |2.2M|838ms",
-      "type": 3,
-      "api": "csp_TTian",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "7lj763gg0939791h1l3888jig44gi291li",
       "changeable": 1
     },
     {
@@ -422,7 +422,7 @@
       "changeable": 1
     },
     {
-      "name": "🍉瓜子 |464K|482ms",
+      "name": "🍉瓜子 |464K|444ms",
       "key": "csp_Guazi",
       "type": 3,
       "api": "csp_GuaziAmns",
