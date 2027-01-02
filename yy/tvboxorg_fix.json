@@ -15,7 +15,7 @@
     },
     {
       "key": "tv_back-023_csp_SNzy",
-      "name": "🐉┃索尼┃高清·ok线路1 |6.4M|43ms",
+      "name": "🐉┃索尼┃高清·ok线路1 |6.5M|63ms",
       "type": 1,
       "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
@@ -52,7 +52,7 @@
     },
     {
       "key": "厂长影视",
-      "name": "厂长 • 影视 |2.2M|101ms",
+      "name": "厂长 • 影视 |2.2M|441ms",
       "type": 3,
       "api": "csp_Czsapp",
       "searchable": 1,
@@ -63,7 +63,7 @@
     },
     {
       "key": "tv_pref-001_WexAiReBo",
-      "name": "💥热播┃秒播💥·王二小 |2.2M|417ms",
+      "name": "💥热播┃秒播💥·王二小 |2.2M|914ms",
       "type": 3,
       "api": "csp_WexAiReBoGuard",
       "searchable": 1,
@@ -73,7 +73,7 @@
     },
     {
       "key": "热播影视",
-      "name": "热播 • APP |2.2M|425ms",
+      "name": "热播 • APP |2.2M|921ms",
       "type": 3,
       "api": "csp_AppRJ",
       "searchable": 1,
@@ -528,18 +528,8 @@
       "quickSearch": 1
     },
     {
-      "key": "tv_pref-001_WexAiGuaZi",
-      "name": "💥瓜子┃秒播💥·王二小 |464K|466ms",
-      "type": 3,
-      "api": "csp_WexAiGuaZiGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/31/6a22c7422ce04211a44f0d7e1dbc50b5.jpg"
-    },
-    {
       "key": "csp_Gz360",
-      "name": "🍉瓜子｜影视 |464K|470ms",
+      "name": "🍉瓜子｜影视 |464K|327ms",
       "type": 3,
       "timeout": 12,
       "searchable": 1,
@@ -547,6 +537,16 @@
       "jar": "http://154.37.215.249:8889/down/CbFspeifNxbT.jar",
       "api": "csp_Gz360",
       "changeable": 1
+    },
+    {
+      "key": "tv_pref-001_WexAiGuaZi",
+      "name": "💥瓜子┃秒播💥·王二小 |464K|335ms",
+      "type": 3,
+      "api": "csp_WexAiGuaZiGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/31/6a22c7422ce04211a44f0d7e1dbc50b5.jpg"
     },
     {
       "key": "4k-av",
